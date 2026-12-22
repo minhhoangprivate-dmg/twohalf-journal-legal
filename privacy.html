@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title data-en="Privacy Policy · Two-Half Journal" data-vi="Chính sách quyền riêng tư · Two-Half Journal">Privacy Policy · Two-Half Journal</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="lang.js"></script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="./">Two-Half Journal<span class="dot">.</span></a>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-set="en" aria-pressed="true">English</button>
+      <button type="button" data-set="vi" aria-pressed="false">Tiếng Việt</button>
+    </div>
+  </header>
+
+  <article class="sheet" data-lang="en">
+    <h1>Privacy Policy</h1>
+    <p class="updated">Effective December 22, 2026</p>
+    <p class="lead">Two-Half Journal is a shared question journal for two people. Each of you writes your own half of every page, and a page opens only when you have both written. Your answers are end-to-end encrypted: nobody else can read them, including us.</p>
+
+    <h2>The short version</h2>
+    <ul>
+      <li>Your <strong>answers are end-to-end encrypted</strong> on your iPhone. Google/Firebase and the developer cannot read them.</li>
+      <li>Our server only knows the <strong>metadata</strong> it needs to run the journal (listed below).</li>
+      <li><strong>No ads, no selling of data, no tracking</strong> across apps or websites, no analytics.</li>
+      <li>You can <strong>delete your account inside the app</strong> at any time.</li>
+    </ul>
+
+    <h2>End-to-end encryption</h2>
+    <p>When you send an answer, it is encrypted on your iPhone (X25519 + HKDF-SHA256 + AES-256-GCM) with a key that only the two phones in that journal can work out. The server stores only the encrypted text. Unsent drafts never leave your phone; they are kept in iOS's most protected storage (Data Protection “Complete”). The app never writes the content of an answer to logs, analytics, crash reports or unencrypted files.</p>
+
+    <h2>What our server knows (metadata)</h2>
+    <p>To run shared journals, the server stores these things <strong>without end-to-end encryption</strong>:</p>
+    <ul>
+      <li><strong>Your account</strong>: the user ID from Sign in with Apple or Google (and the email address Apple/Google shares with Firebase Authentication), when the account was created, and the app language you chose (so notifications arrive in your language).</li>
+      <li><strong>Who is paired with whom</strong>: the two members of each journal, the invite code used and when, and the public keys of your devices.</li>
+      <li><strong>When you submit</strong>: which page each person submitted and the server time it was submitted (this is the date shown on the page). The server never knows what you wrote.</li>
+      <li><strong>What you have bought</strong>: your unlocked themes, extra notebooks, app lock, and Apple transaction IDs (to stop the same receipt being used twice and to handle refunds).</li>
+      <li><strong>Notebook name, theme, nicknames and colors</strong> you chose. These are stored as plain text because the person joining with your code needs to see them before the two phones share a key.</li>
+      <li><strong>Question order</strong>: each person's own shuffled order of question numbers (only you can read yours).</li>
+      <li><strong>Recovery backup</strong>: a copy of the notebook key, encrypted with your 24-character recovery code. Without the code it is unreadable.</li>
+      <li><strong>Push notification tokens</strong> for your devices.</li>
+    </ul>
+
+    <h2>Where the data is stored</h2>
+    <p>The server is Google Firebase (Firebase Authentication, Cloud Firestore, Cloud Functions, Cloud Messaging) on Google Cloud in the <strong>Singapore region (asia-southeast1)</strong>. Google processes this data on our behalf under the <a href="https://firebase.google.com/support/privacy">Firebase privacy and security terms</a>.</p>
+
+    <h2>Notebook keys and iCloud Keychain</h2>
+    <p>So that changing phones does not lose your journals, each notebook's key and your recovery code are saved in <strong>iCloud Keychain</strong>, which Apple end-to-end encrypts. Apple, Firebase and the developer cannot read it. Your device's own private key stays only on that device. If you lose iCloud Keychain, you can still open a notebook with its recovery code or by approving the new phone from an old one.</p>
+
+    <h2>Push notifications</h2>
+    <p>If you allow notifications, the only message we send is “A page just opened” when you have <strong>both</strong> written a page. It never says that the other person has written, and it never includes the question or a page number. Notifications go through Apple Push Notification service and Firebase Cloud Messaging. Daily reminders, if you turn them on, are created on your phone and are the same for everyone.</p>
+
+    <h2>Purchases</h2>
+    <p>Apple processes all payments through the App Store. We never see your name, card or payment details. The app sends the Apple-signed transaction to our server, which checks Apple's signature and records what you have unlocked. Apple also tells our server about refunds so the matching purchase can be removed.</p>
+
+    <h2>Face ID, Touch ID and app passcode</h2>
+    <p>App lock uses Apple's LocalAuthentication on your phone. Two-Half Journal only learns whether the check succeeded and never receives biometric data. The 4-digit backup passcode is stored only on your phone as a salted fingerprint, never as plain text.</p>
+
+    <h2>Keepsake export</h2>
+    <p>Exporting a finished journal as a PDF or images happens entirely on your phone. The file goes only where you choose in the iOS share sheet.</p>
+
+    <h2>No ads, no selling, no tracking</h2>
+    <p>Two-Half Journal has no advertising, does not sell or share personal data, does not track you across other companies' apps or websites, and contains no analytics or advertising SDKs.</p>
+
+    <h2>Closing a notebook and deleting your account</h2>
+    <ul>
+      <li><strong>Close a notebook</strong> (Notebook settings › Close notebook): the notebook becomes read-only for both people immediately. You both have <strong>30 days</strong> to read and export it; then the server deletes it completely, including its encrypted answers, invite codes and order data.</li>
+      <li><strong>Delete your account</strong> (Settings › Delete account): notebooks still waiting for a partner are deleted at once; open notebooks are closed (the other person keeps 30 days to read and export, then they are deleted); your profile, purchase records and sign-in account are deleted. Apple keeps its own record of your App Store purchases, so you can restore them if you sign up again.</li>
+    </ul>
+
+    <h2>Children</h2>
+    <p>Two-Half Journal is not directed at children under 13 and we do not knowingly collect their data.</p>
+
+    <h2>Your rights</h2>
+    <p>You can see and change your nickname, colors and notebook names in the app, export your journals, and delete your account. For any other request about your data, email us.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>If this policy changes, the new version will be published on this page with a new effective date.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about privacy? Email <a href="mailto:arthurboyce.support@gmail.com">arthurboyce.support@gmail.com</a>. We usually reply within a few days.</p>
+    <p><a href="support.html">Help &amp; Support →</a></p>
+  </article>
+
+  <article class="sheet" data-lang="vi">
+    <h1>Chính sách quyền riêng tư</h1>
+    <p class="updated">Hiệu lực từ ngày 22/12/2026</p>
+    <p class="lead">Two-Half Journal là cuốn sổ câu hỏi chung của hai người. Mỗi người viết nửa trang của mình, và trang chỉ mở khi cả hai đã viết. Câu trả lời được mã hoá đầu-cuối: không ai khác đọc được, kể cả chúng tôi.</p>
+
+    <h2>Tóm tắt</h2>
+    <ul>
+      <li><strong>Câu trả lời được mã hoá đầu-cuối</strong> ngay trên iPhone của bạn. Google/Firebase và nhà phát triển không đọc được.</li>
+      <li>Máy chủ chỉ biết những <strong>siêu dữ liệu</strong> cần để sổ chạy được (liệt kê bên dưới).</li>
+      <li><strong>Không quảng cáo, không bán dữ liệu, không theo dõi</strong> chéo app hay website, không phân tích hành vi.</li>
+      <li>Bạn có thể <strong>xoá tài khoản ngay trong app</strong> bất cứ lúc nào.</li>
+    </ul>
+
+    <h2>Mã hoá đầu-cuối</h2>
+    <p>Khi bạn gửi câu trả lời, câu đó được mã hoá ngay trên iPhone (X25519 + HKDF-SHA256 + AES-256-GCM) bằng một khoá mà chỉ hai máy trong sổ tự tính ra được. Máy chủ chỉ lưu bản đã mã hoá. Bản nháp chưa gửi không bao giờ rời máy; nó nằm trong vùng bảo vệ cao nhất của iOS (Data Protection "Complete"). App không bao giờ ghi nội dung câu trả lời ra log, công cụ phân tích, báo cáo lỗi hay file không mã hoá.</p>
+
+    <h2>Máy chủ biết gì (siêu dữ liệu)</h2>
+    <p>Để sổ chung chạy được, máy chủ lưu những thứ sau <strong>không mã hoá đầu-cuối</strong>:</p>
+    <ul>
+      <li><strong>Tài khoản</strong>: mã người dùng từ Sign in with Apple hoặc Google (và email mà Apple/Google chia sẻ với Firebase Authentication), thời điểm tạo tài khoản, ngôn ngữ bạn chọn trong app (để thông báo đúng ngôn ngữ).</li>
+      <li><strong>Ai ghép với ai</strong>: hai thành viên của từng sổ, mã mời đã dùng và lúc nào, khoá công khai của các máy.</li>
+      <li><strong>Thời điểm nộp</strong>: mỗi người đã nộp trang nào và giờ máy chủ lúc nộp (đây là ngày hiện trên trang). Máy chủ không biết bạn viết gì.</li>
+      <li><strong>Quyền đã mua</strong>: chủ đề đã mở, số sổ mua thêm, khoá ứng dụng, mã giao dịch Apple (để một biên lai không dùng hai lần và để xử lý hoàn tiền).</li>
+      <li><strong>Tên sổ, chủ đề, biệt danh, màu</strong> bạn chọn. Những thứ này lưu dạng thường vì người nhập mã cần thấy trước khi hai máy có khoá chung.</li>
+      <li><strong>Thứ tự câu hỏi</strong>: thứ tự số câu đã xáo riêng của từng người (chỉ chính bạn đọc được thứ tự của mình).</li>
+      <li><strong>Bản dự phòng khoá</strong>: bản sao khoá của sổ, đã mã hoá bằng mã khôi phục 24 ký tự của bạn. Không có mã thì không đọc được.</li>
+      <li><strong>Mã nhận thông báo đẩy</strong> của các máy.</li>
+    </ul>
+
+    <h2>Dữ liệu lưu ở đâu</h2>
+    <p>Máy chủ là Google Firebase (Firebase Authentication, Cloud Firestore, Cloud Functions, Cloud Messaging) trên Google Cloud, <strong>vùng Singapore (asia-southeast1)</strong>. Google xử lý dữ liệu này thay mặt chúng tôi theo <a href="https://firebase.google.com/support/privacy">điều khoản quyền riêng tư và bảo mật của Firebase</a>.</p>
+
+    <h2>Khoá của sổ và iCloud Keychain</h2>
+    <p>Để đổi điện thoại không mất sổ, khoá của từng sổ và mã khôi phục được lưu trong <strong>iCloud Keychain</strong>, được Apple mã hoá đầu-cuối. Apple, Firebase và nhà phát triển đều không đọc được. Khoá riêng của từng máy chỉ nằm trên máy đó. Nếu mất iCloud Keychain, bạn vẫn mở lại sổ được bằng mã khôi phục hoặc bằng cách cho phép máy mới từ máy cũ.</p>
+
+    <h2>Thông báo đẩy</h2>
+    <p>Nếu bạn cho phép, thông báo duy nhất chúng tôi gửi là "Một trang vừa mở" khi <strong>cả hai</strong> đã viết một trang. Thông báo không bao giờ báo người kia vừa viết, không kèm câu hỏi hay số trang. Thông báo đi qua dịch vụ thông báo đẩy của Apple và Firebase Cloud Messaging. Nhắc nhở hằng ngày (nếu bật) do chính máy bạn tạo và giống nhau cho mọi người.</p>
+
+    <h2>Mua hàng</h2>
+    <p>Apple xử lý mọi thanh toán qua App Store. Chúng tôi không thấy tên, thẻ hay thông tin thanh toán của bạn. App gửi giao dịch đã được Apple ký lên máy chủ; máy chủ kiểm chữ ký của Apple rồi ghi lại những gì bạn đã mở khoá. Apple cũng báo cho máy chủ khi có hoàn tiền để gỡ đúng món đó.</p>
+
+    <h2>Face ID, Touch ID và mã số khoá app</h2>
+    <p>Khoá ứng dụng dùng LocalAuthentication của Apple ngay trên máy. Two-Half Journal chỉ biết kết quả đúng/sai, không bao giờ nhận dữ liệu sinh trắc học. Mã số 4 chữ số dự phòng chỉ lưu trên máy dưới dạng dấu vân băm có muối, không bao giờ lưu nguyên văn.</p>
+
+    <h2>Xuất sổ kỷ niệm</h2>
+    <p>Xuất sổ đã hoàn thành ra PDF hoặc ảnh được làm hoàn toàn trên máy bạn. File chỉ đi tới nơi bạn chọn trong màn chia sẻ của iOS.</p>
+
+    <h2>Không quảng cáo, không bán dữ liệu, không theo dõi</h2>
+    <p>Two-Half Journal không có quảng cáo, không bán hay chia sẻ dữ liệu cá nhân, không theo dõi bạn qua app hay website của công ty khác, và không chứa bộ công cụ phân tích hay quảng cáo nào.</p>
+
+    <h2>Khép sổ và xoá tài khoản</h2>
+    <ul>
+      <li><strong>Khép sổ</strong> (Cài đặt sổ › Khép sổ): sổ thành chỉ đọc cho cả hai ngay lập tức. Hai người còn <strong>30 ngày</strong> để xem và xuất; sau đó máy chủ xoá sạch sổ, gồm câu trả lời đã mã hoá, mã mời và thứ tự câu.</li>
+      <li><strong>Xoá tài khoản</strong> (Cài đặt › Xoá tài khoản): sổ đang chờ ghép bị xoá ngay; sổ đang mở được khép (người kia còn 30 ngày để xem và xuất, rồi bị xoá); hồ sơ, bản ghi mua hàng và tài khoản đăng nhập của bạn bị xoá. Apple vẫn giữ lịch sử mua trên App Store của bạn, nên đăng ký lại thì có thể khôi phục giao dịch.</li>
+    </ul>
+
+    <h2>Trẻ em</h2>
+    <p>Two-Half Journal không dành cho trẻ dưới 13 tuổi và chúng tôi không cố ý thu thập dữ liệu của trẻ em.</p>
+
+    <h2>Quyền của bạn</h2>
+    <p>Bạn xem và đổi được biệt danh, màu, tên sổ trong app, xuất sổ, và xoá tài khoản. Các yêu cầu khác về dữ liệu, hãy gửi email cho chúng tôi.</p>
+
+    <h2>Thay đổi chính sách</h2>
+    <p>Nếu chính sách thay đổi, bản mới sẽ được đăng ở trang này kèm ngày hiệu lực mới.</p>
+
+    <h2>Liên hệ</h2>
+    <p>Có câu hỏi về quyền riêng tư? Gửi email tới <a href="mailto:arthurboyce.support@gmail.com">arthurboyce.support@gmail.com</a>. Chúng tôi thường trả lời trong vài ngày.</p>
+    <p><a href="support.html">Trợ giúp &amp; Hỗ trợ →</a></p>
+  </article>
+
+  <footer>© 2026 Two-Half Journal</footer>
+</main>
+</body>
+</html>
