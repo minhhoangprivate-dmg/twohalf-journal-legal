@@ -20,7 +20,7 @@
 
   <article class="sheet" data-lang="en">
     <h1>Privacy Policy</h1>
-    <p class="updated">Effective December 22, 2026</p>
+    <p class="updated">Effective December 24, 2026</p>
     <p class="lead">Two-Half Journal is a shared question journal for two people. Each of you writes your own half of every page, and a page opens only when you have both written. Your answers are end-to-end encrypted: nobody else can read them, including us.</p>
 
     <h2>The short version</h2>
@@ -37,7 +37,7 @@
     <h2>What our server knows (metadata)</h2>
     <p>To run shared journals, the server stores these things <strong>without end-to-end encryption</strong>:</p>
     <ul>
-      <li><strong>Your account</strong>: the user ID from Sign in with Apple or Google (and the email address Apple/Google shares with Firebase Authentication), when the account was created, and the app language you chose (so notifications arrive in your language).</li>
+      <li><strong>Your account</strong>: the user ID from Sign in with Apple or Google (and the email address Apple/Google shares with Firebase Authentication), when the account was created, and the app language you chose (so notifications arrive in your language). If Apple or Google shares your name when you sign in, Firebase Authentication stores that name.</li>
       <li><strong>Who is paired with whom</strong>: the two members of each journal, the invite code used and when, and the public keys of your devices.</li>
       <li><strong>When you submit</strong>: which page each person submitted and the server time it was submitted (this is the date shown on the page). The server never knows what you wrote.</li>
       <li><strong>What you have bought</strong>: your unlocked themes, extra notebooks, app lock, and Apple transaction IDs (to stop the same receipt being used twice and to handle refunds).</li>
@@ -49,6 +49,9 @@
 
     <h2>Where the data is stored</h2>
     <p>The server is Google Firebase (Firebase Authentication, Cloud Firestore, Cloud Functions, Cloud Messaging) on Google Cloud in the <strong>Singapore region (asia-southeast1)</strong>. Google processes this data on our behalf under the <a href="https://firebase.google.com/support/privacy">Firebase privacy and security terms</a>.</p>
+
+    <h2>Google sign-in and Firebase libraries</h2>
+    <p>The Google libraries in the app (Sign in with Google and Firebase) may process your IP address, device identifiers and technical diagnostic data to sign you in, deliver notifications, prevent fraud and keep the service stable. Google may estimate your approximate location from your IP address. The app does not ask for location permission and does not use this data for advertising or tracking.</p>
 
     <h2>Notebook keys and iCloud Keychain</h2>
     <p>So that changing phones does not lose your journals, each notebook's key and your recovery code are saved in <strong>iCloud Keychain</strong>, which Apple end-to-end encrypts. Apple, Firebase and the developer cannot read it. Your device's own private key stays only on that device. If you lose iCloud Keychain, you can still open a notebook with its recovery code or by approving the new phone from an old one.</p>
@@ -90,7 +93,7 @@
 
   <article class="sheet" data-lang="vi">
     <h1>Chính sách quyền riêng tư</h1>
-    <p class="updated">Hiệu lực từ ngày 22/12/2026</p>
+    <p class="updated">Hiệu lực từ ngày 24/12/2026</p>
     <p class="lead">Two-Half Journal là cuốn sổ câu hỏi chung của hai người. Mỗi người viết nửa trang của mình, và trang chỉ mở khi cả hai đã viết. Câu trả lời được mã hoá đầu-cuối: không ai khác đọc được, kể cả chúng tôi.</p>
 
     <h2>Tóm tắt</h2>
@@ -107,7 +110,7 @@
     <h2>Máy chủ biết gì (siêu dữ liệu)</h2>
     <p>Để sổ chung chạy được, máy chủ lưu những thứ sau <strong>không mã hoá đầu-cuối</strong>:</p>
     <ul>
-      <li><strong>Tài khoản</strong>: mã người dùng từ Sign in with Apple hoặc Google (và email mà Apple/Google chia sẻ với Firebase Authentication), thời điểm tạo tài khoản, ngôn ngữ bạn chọn trong app (để thông báo đúng ngôn ngữ).</li>
+      <li><strong>Tài khoản</strong>: mã người dùng từ Sign in with Apple hoặc Google (và email mà Apple/Google chia sẻ với Firebase Authentication), thời điểm tạo tài khoản, ngôn ngữ bạn chọn trong app (để thông báo đúng ngôn ngữ). Nếu Apple hoặc Google chia sẻ tên của bạn khi đăng nhập, Firebase Authentication lưu tên đó.</li>
       <li><strong>Ai ghép với ai</strong>: hai thành viên của từng sổ, mã mời đã dùng và lúc nào, khoá công khai của các máy.</li>
       <li><strong>Thời điểm nộp</strong>: mỗi người đã nộp trang nào và giờ máy chủ lúc nộp (đây là ngày hiện trên trang). Máy chủ không biết bạn viết gì.</li>
       <li><strong>Quyền đã mua</strong>: chủ đề đã mở, số sổ mua thêm, khoá ứng dụng, mã giao dịch Apple (để một biên lai không dùng hai lần và để xử lý hoàn tiền).</li>
@@ -119,6 +122,9 @@
 
     <h2>Dữ liệu lưu ở đâu</h2>
     <p>Máy chủ là Google Firebase (Firebase Authentication, Cloud Firestore, Cloud Functions, Cloud Messaging) trên Google Cloud, <strong>vùng Singapore (asia-southeast1)</strong>. Google xử lý dữ liệu này thay mặt chúng tôi theo <a href="https://firebase.google.com/support/privacy">điều khoản quyền riêng tư và bảo mật của Firebase</a>.</p>
+
+    <h2>Đăng nhập Google và thư viện Firebase</h2>
+    <p>Các thư viện của Google trong app (Đăng nhập với Google và Firebase) có thể xử lý địa chỉ IP, mã thiết bị và dữ liệu chẩn đoán kỹ thuật để đăng nhập, gửi thông báo, chống gian lận và giữ dịch vụ ổn định. Google có thể ước lượng vị trí gần đúng từ địa chỉ IP. App không xin quyền vị trí và không dùng dữ liệu này để quảng cáo hay theo dõi.</p>
 
     <h2>Khoá của sổ và iCloud Keychain</h2>
     <p>Để đổi điện thoại không mất sổ, khoá của từng sổ và mã khôi phục được lưu trong <strong>iCloud Keychain</strong>, được Apple mã hoá đầu-cuối. Apple, Firebase và nhà phát triển đều không đọc được. Khoá riêng của từng máy chỉ nằm trên máy đó. Nếu mất iCloud Keychain, bạn vẫn mở lại sổ được bằng mã khôi phục hoặc bằng cách cho phép máy mới từ máy cũ.</p>
